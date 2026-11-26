@@ -4,6 +4,10 @@ VADAS-India (Vehicle Autonomous Driving Assistance System for Indian Roads) is a
 
 > **Safety notice:** This is a research/demo project, not a certified driver-assistance or autonomous-driving system. Its output may be inaccurate or delayed. Do not use it to control a vehicle or make real-world driving decisions.
 
+## Published research
+
+[View the published research paper on IEEE Xplore](https://ieeexplore.ieee.org/document/11761303).
+
 ## Features
 
 - Detects road users and objects using a YOLOv8 model trained for the Indian Driving Dataset (IDD).
